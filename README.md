@@ -108,12 +108,7 @@ Desenvolvimento e manutenção de aplicações corporativas com Java, Spring Boo
 
 <img src="assets/divider.svg" width="100%"/>
 
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=nathan-wedig&show_icons=true&hide_border=true&count_private=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=8b949e&locale=pt-br"/>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nathan-wedig&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&locale=pt-br"/>
-</p>
-
-<!-- Opcional: precisa do workflow .github/workflows/snake.yml no repositório nathan-wedig/nathan-wedig -->
+<!-- Gerada pelo workflow .github/workflows/snake.yml -->
 <p align="center">
   <img src="https://raw.githubusercontent.com/nathan-wedig/nathan-wedig/output/github-contribution-grid-snake-dark.svg" alt="Contribuições"/>
 </p>
