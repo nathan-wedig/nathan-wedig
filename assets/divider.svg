@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="6" viewBox="0 0 820 6" preserveAspectRatio="none">
+<defs><linearGradient id="g"><stop offset="0" stop-color="#58a6ff" stop-opacity="0"/><stop offset=".5" stop-color="#58a6ff"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></linearGradient>
+<clipPath id="l"><rect y="2" width="820" height="2" rx="1"/></clipPath></defs>
+<rect y="2" width="820" height="2" rx="1" fill="#21262d"/>
+<rect y="0" width="220" height="6" fill="url(#g)" clip-path="url(#l)"><animate attributeName="x" from="-220" to="820" dur="4s" repeatCount="indefinite"/></rect>
+</svg>

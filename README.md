@@ -1,190 +1,119 @@
-# Olá, eu sou Nathan Wedig Wermuth
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:161b22&height=160&text=Nathan%20Wedig%20Wermuth&fontSize=40&fontColor=e6edf3&animation=fadeIn&fontAlignY=42&desc=Analista%20de%20Sistemas%20%C2%B7%20Full%20Stack%20Developer&descAlignY=68&descSize=16" width="100%"/>
+</p>
 
-### Analista de Sistemas | Desenvolvedor Full Stack
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=1200&color=8B949E&center=true&vCenter=true&width=520&lines=Java+%C2%B7+Spring+Boot+%C2%B7+React;APIs+REST+e+integra%C3%A7%C3%A3o+com+ERP;Automa%C3%A7%C3%A3o+de+processos+corporativos" alt="Typing SVG"/>
+</p>
 
-Sou **Analista de Sistemas e Desenvolvedor Full Stack**, com experiência no desenvolvimento de aplicações corporativas, APIs REST, integração de sistemas e automação de processos.
+<p align="center">
+  <a href="https://linkedin.com/in/nathan-wedig"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=e6edf3"/></a>
+  <a href="mailto:nathanwedig5@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=e6edf3"/></a>
+</p>
 
-Atuo principalmente com **Java, Spring Boot e React**, desenvolvendo aplicações web e serviços integrados a ERPs e bancos de dados corporativos.
+<br/>
 
-Também possuo experiência com **React Native e Expo** para desenvolvimento mobile, além de conhecimentos em arquitetura multicamadas, autenticação, regras de negócio, persistência de dados e integração entre diferentes aplicações.
+<img align="right" src="assets/code.svg" width="400" alt="Editor de código animado"/>
 
-Tenho experiência adicional com **infraestrutura, servidores Windows, Microsoft 365 e manutenção de sistemas corporativos**.
+### Sobre
 
----
+Analista de Sistemas e Desenvolvedor Full Stack, com foco em aplicações corporativas, APIs REST, integração com ERPs e automação de processos.
 
-## Sobre mim
+Trabalho principalmente com **Java, Spring Boot e React**, e com **React Native / Expo** no mobile. Tenho experiência com arquitetura multicamadas, autenticação com Spring Security e JWT, regras de negócio e persistência em múltiplos bancos de dados.
 
-* Desenvolvimento Full Stack com foco em **Java, Spring Boot e React**
-* Desenvolvimento de **APIs REST**
-* Desenvolvimento de aplicações mobile com **React Native e Expo**
-* Integração de aplicações com **ERPs corporativos**
-* Experiência com **IBM DB2, SQL Server, MySQL, SQLite e H2**
-* Implementação de **regras de negócio e processos corporativos**
-* Arquitetura multicamadas e padrões de desenvolvimento
-* Autenticação e autorização utilizando **Spring Security e JWT**
-* Desenvolvimento de soluções para **automação e otimização de processos**
-* Experiência com infraestrutura, servidores e sistemas internos
-* Português nativo e **inglês avançado**
+Também atuo com infraestrutura: servidores Windows, Microsoft 365 e sistemas internos.
 
----
+Tecnólogo em Análise e Desenvolvimento de Sistemas pela Universidade Feevale · Inglês avançado
 
-## Tecnologias
+<br clear="right"/>
 
-### Backend
+### Stack
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge\&logo=springsecurity\&logoColor=white)
-![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge\&logo=spring\&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge\&logo=hibernate\&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge\&logo=apachemaven\&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,maven,hibernate,react,ts,js,html,css,materialui,mysql,sqlite,git,python,windows&theme=dark&perline=15" />
+</p>
 
-### Frontend Web
+<p>
+  <img src="https://img.shields.io/badge/IBM_DB2-161b22?style=flat-square&logo=ibm&logoColor=e6edf3"/>
+  <img src="https://img.shields.io/badge/SQL_Server-161b22?style=flat-square&logo=microsoftsqlserver&logoColor=e6edf3"/>
+  <img src="https://img.shields.io/badge/H2-161b22?style=flat-square"/>
+  <img src="https://img.shields.io/badge/React_Native-161b22?style=flat-square&logo=react&logoColor=e6edf3"/>
+  <img src="https://img.shields.io/badge/Expo-161b22?style=flat-square&logo=expo&logoColor=e6edf3"/>
+  <img src="https://img.shields.io/badge/Spring_Security-161b22?style=flat-square&logo=springsecurity&logoColor=e6edf3"/>
+  <img src="https://img.shields.io/badge/JWT-161b22?style=flat-square&logo=jsonwebtokens&logoColor=e6edf3"/>
+</p>
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
-![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge\&logo=mui\&logoColor=white)
+<img src="assets/divider.svg" width="100%"/>
 
-### Mobile
+## Projetos
 
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge\&logo=expo\&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
-![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge\&logo=axios\&logoColor=white)
+<p align="center"><img src="assets/flow.svg" width="100%" alt="ERP, API e aplicações"/></p>
 
-### Bancos de Dados
+### Controle de Manutenção
 
-![IBM DB2](https://img.shields.io/badge/IBM_DB2-052FAD?style=for-the-badge\&logo=ibm\&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)
-![H2](https://img.shields.io/badge/H2-000000?style=for-the-badge\&logo=h2\&logoColor=white)
+Sistema full stack com API REST em Spring Boot, aplicação web e app mobile em React Native / Expo. Arquitetura em camadas: Controllers, Services, Repositories, DTOs e Entities.
 
-### Ferramentas e Infraestrutura
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Backend</b><br/>
+      Spring Security + JWT com RBAC<br/>
+      Ordens de serviço e ciclo de vida<br/>
+      Manutenção preventiva e checklists<br/>
+      Custos, fornecedores e setores<br/>
+      Relatórios em PDF e CSV
+    </td>
+    <td width="50%" valign="top">
+      <b>Mobile</b><br/>
+      Identificação de máquinas por QR Code<br/>
+      Funcionamento offline<br/>
+      Persistência local e sincronização<br/>
+      Upload de documentos<br/>
+      Distribuição via APK
+    </td>
+  </tr>
+</table>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge\&logo=windows\&logoColor=white)
-![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge\&logo=microsoft\&logoColor=white)
+`Java 17` `Spring Boot` `JPA` `Hibernate` `H2` `React Native` `Expo` `TypeScript` `AsyncStorage`
 
----
+[Ver repositório →](https://github.com/nathan-wedig/controle-manutencao)
 
-# Projetos em Destaque
+<br/>
 
-## Sistema de Controle de Manutenção
+### Gestão Logística e Expedição
 
-Sistema full-stack para gerenciamento de manutenções, composto por **API REST em Spring Boot, aplicação web integrada e aplicativo mobile desenvolvido com React Native e Expo**.
+Sistema integrado ao ERP corporativo para automatizar processos de logística e expedição. Arquitetura Multi-DataSource com IBM DB2 (ERP) e SQLite (banco auxiliar), Repository e DTO Pattern, gerenciamento de transações e geração dinâmica de relatórios.
 
-O projeto foi desenvolvido com arquitetura em camadas, separando responsabilidades entre Controllers, Services, Repositories, DTOs e Entities.
+`Java` `Spring Boot` `JPA` `React` `Material UI` `IBM DB2` `SQLite`
 
-### Principais características
+<sub>Código privado: utiliza estruturas e dados internos do ambiente corporativo.</sub>
 
-* Autenticação e autorização utilizando **Spring Security e JWT**
-* Controle de acesso baseado em perfis (RBAC)
-* Cadastro e gerenciamento de máquinas
-* Ordens de serviço
-* Controle do ciclo de vida das ordens
-* Manutenção preventiva
-* Checklists
-* Controle de custos
-* Gestão de fornecedores e setores
-* Dashboard gerencial
-* Relatórios em PDF e CSV
-* Upload e gerenciamento de documentos
-* Identificação de máquinas através de **QR Code**
-* Funcionamento offline no aplicativo mobile
-* Persistência local e sincronização posterior
-* Geração de APK para distribuição Android
+<br/>
 
-### Tecnologias
+### Monitoramento da Produção
 
-**Java 17, Spring Boot, Spring Security, JWT, Spring Data JPA, Hibernate, H2, Maven, React Native, Expo, TypeScript, Axios, AsyncStorage e NetInfo.**
+Dashboard de indicadores operacionais integrado diretamente ao IBM DB2. Indicadores diários e semanais, metas por setor, detalhamento por ordens, lotes e modelos, com atualização automática.
 
-[Ver projeto no GitHub](https://github.com/nathan-wedig/controle-manutencao)
+`Java` `Spring Boot` `React` `IBM DB2` `REST`
 
----
+<sub>Código privado: utiliza estruturas e dados internos do ambiente corporativo.</sub>
 
-## Sistema de Gestão Logística e Expedição
-
-Sistema Full Stack desenvolvido para integração com ERP corporativo e automação de processos relacionados à logística e expedição.
-
-### Principais características
-
-* Integração com ERP utilizando **IBM DB2**
-* Banco de dados auxiliar utilizando **SQLite**
-* Arquitetura **Multi-DataSource**
-* APIs REST
-* Consultas e processamento de dados corporativos
-* Implementação de regras de negócio
-* Geração dinâmica de relatórios
-* Automação de processos manuais
-* Arquitetura multicamadas
-* Repository Pattern
-* DTO Pattern
-* Transaction Management
-
-### Tecnologias
-
-**Java, Spring Boot, Spring Data JPA, Hibernate, React, Material UI, IBM DB2, SQLite e Maven.**
-
-> O código-fonte deste projeto não está disponível publicamente devido à utilização de estruturas e dados internos do ambiente corporativo.
-
----
-
-## Sistema de Monitoramento da Produção
-
-Dashboard desenvolvido para acompanhamento da produção e visualização de indicadores operacionais.
-
-### Principais características
-
-* Integração direta com **IBM DB2**
-* Indicadores diários e semanais
-* Metas de produção por setor
-* Detalhamento por ordens, lotes e modelos
-* Atualização automática dos indicadores
-* Persistência de configurações
-* Dashboard para acompanhamento operacional
-
-### Tecnologias
-
-**Java, Spring Boot, React, IBM DB2, REST APIs e JSON.**
-
-> O código-fonte deste projeto não está disponível publicamente devido à utilização de estruturas e dados internos do ambiente corporativo.
-
----
-
-## Formação
-
-**Tecnologia em Análise e Desenvolvimento de Sistemas**
-
-Universidade Feevale
-
-**2024 – 2026 | Concluído**
-
----
+<img src="assets/divider.svg" width="100%"/>
 
 ## Experiência
 
-### Analista de Sistemas — Móveis Germania
+**Analista de Sistemas** · Móveis Germania · <sub>Jul 2025 – atual</sub>
 
-**Julho/2025 – Atual**
+Desenvolvimento e manutenção de aplicações corporativas com Java, Spring Boot e React. APIs REST, integração com ERP via IBM DB2, regras de negócio e automação de processos. Suporte a sistemas internos, servidores Windows e infraestrutura de TI.
 
-Atuação no desenvolvimento e manutenção de aplicações corporativas utilizando **Java, Spring Boot e React**, desenvolvimento de APIs REST, integração com ERP através de IBM DB2, implementação de regras de negócio e automação de processos.
-
-Também atuo com suporte e manutenção de sistemas internos, servidores Windows e infraestrutura de TI.
-
----
-
-## Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/nathan-wedig)
-
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:nathanwedig5@gmail.com)
-
----
+<img src="assets/divider.svg" width="100%"/>
 
 <p align="center">
-  Desenvolvendo soluções com foco em integração, automação e eficiência.
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=nathan-wedig&show_icons=true&hide_border=true&count_private=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=8b949e&locale=pt-br"/>
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nathan-wedig&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&locale=pt-br"/>
+</p>
+
+<!-- Opcional: precisa do workflow .github/workflows/snake.yml no repositório nathan-wedig/nathan-wedig -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nathan-wedig/nathan-wedig/output/github-contribution-grid-snake-dark.svg" alt="Contribuições"/>
 </p>
